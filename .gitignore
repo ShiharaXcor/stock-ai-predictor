@@ -1,0 +1,55 @@
+# Virtual environment
+stock-ai-env/
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment variables
+.env
+
+# Large model files
+models/*.h5
+models/*.pt
+models/*.pkl
+models/*.joblib
+models/*.txt
+models/*.keras
+
+# Data files (too large for GitHub)
+data/raw/
+data/processed/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Streamlit cache
+.streamlit/
+
+# Optuna database
+*.db
+
+# Logs
+*.log
+logs/
+
+# Distribution
+dist/
+build/
+*.egg-info/
